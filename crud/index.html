@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú Restaurante</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="container-fluid p-4 bg-dark text-light">
+    <h1 class="text-center mb-4 fw-bold text-warning">🍽 Menú Restaurante</h1>
+    <div class="row">
+      
+      <!-- Columna izquierda - Carta -->
+      <div class="col-md-6">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card menu-card">
+              <img src="pexels-enginakyurt-1435903.jpg" class="card-img-top" alt="Pizza">
+              <div class="card-body">
+                <h5 class="card-title">Pizza</h5>
+                <p class="card-text text-muted">Deliciosa pizza con queso y pepperoni</p>
+                <span class="badge bg-warning text-dark">$35,000</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-md-6">
+            <div class="card menu-card">
+              <img src="istockphoto-1441138791-1024x1024.jpg" class="card-img-top" alt="Lasagna">
+              <div class="card-body">
+                <h5 class="card-title">Lasagna</h5>
+                <p class="card-text text-muted">Capas de pasta, carne y queso gratinado</p>
+                <span class="badge bg-warning text-dark">$40,000</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-md-6">
+            <div class="card menu-card">
+              <img src="pexels-enginakyurt-1438672.jpg" class="card-img-top" alt="Pasta">
+              <div class="card-body">
+                <h5 class="card-title">Pasta</h5>
+                <p class="card-text text-muted">Pasta fresca con salsa al gusto</p>
+                <span class="badge bg-warning text-dark">$28,000</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-md-6">
+            <div class="card menu-card">
+              <img src="istockphoto-155380541-1024x1024.jpg" class="card-img-top" alt="Canelones">
+              <div class="card-body">
+                <h5 class="card-title">Canelones</h5>
+                <p class="card-text text-muted">Rellenos de carne y bañados en salsa</p>
+                <span class="badge bg-warning text-dark">$38,000</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-md-6">
+            <div class="card menu-card">
+              <img src="istockphoto-2161769428-1024x1024.jpg" class="card-img-top" alt="Rissotto">
+              <div class="card-body">
+                <h5 class="card-title">Rissotto</h5>
+                <p class="card-text text-muted">Arroz cremoso con champiñones</p>
+                <span class="badge bg-warning text-dark">$42,000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Columna derecha - Pedidos -->
+      <div class="col-md-6">
+        <form class="p-3 border rounded bg-dark shadow">
+          <div class="mb-3">
+            <label class="form-label text-warning">Cliente</label>
+            <input type="text" class="cliente form-control bg-dark text-light border-warning" />
+          </div>
+          <div class="mb-3">
+            <label class="form-label text-warning">Producto</label>
+            <select class="producto form-select bg-dark text-light border-warning">
+              <option selected value="">Seleccione un Producto</option>
+              <option value="Pizza">Pizza</option>
+              <option value="Lasagna">Lasagna</option>
+              <option value="Pasta">Pasta</option>
+              <option value="Canelones">Canelones</option>
+              <option value="Rissotto">Rissotto</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label class="form-label text-warning">Precio</label>
+            <input type="number" min="20000" max="60000" class="precio form-control bg-dark text-light border-warning" />
+          </div>
+          <div class="mb-3">
+            <label class="form-label text-warning">Imagen</label>
+            <input type="url" class="imagen form-control bg-dark text-light border-warning" />
+          </div>
+          <div class="mb-3">
+            <label class="form-label text-warning">Observación</label>
+            <input type="text" class="observacion form-control bg-dark text-light border-warning" />
+          </div>
+          <button type="button" class="btn-guardar btn btn-warning fw-bold">Guardar Pedido</button>
+          <button type="button" class="d-none btn-actualizar btn btn-success fw-bold">Actualizar Pedido</button>
+          <div class="mb-3 mt-3">
+            <label class="form-label fw-bold text-light">Buscar Pedido:</label>
+            <input type="text" class="form-control bg-dark text-light border-warning" id="buscarPedido" placeholder="Escribe el nombre del cliente..."/>
+          </div>
+        </form>
+
+        <table class="table table-dark table-hover mt-4">
+          <thead class="table-warning text-dark">
+            <tr>
+              <th>#</th>
+              <th>Cliente</th>
+              <th>Producto</th>
+              <th>Precio</th>
+              <th>Imagen</th>
+              <th>Descripción</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="localStorageConBusqueda.js"></script>
+</body>
+</html>
